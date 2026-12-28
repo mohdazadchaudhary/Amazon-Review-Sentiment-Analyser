@@ -334,3 +334,20 @@ else:
                     st.warning("Models disagree — LR verdict used as final")
             else:
                 st.info("Train model for Logistic Regression results:\npython sentiment_engine.py")
+
+
+# ── Footer ─────────────────────────────────────────────────────────────
+st.markdown(
+    """
+    <div style="margin-top: 32px; padding-top: 16px; border-top: 1px solid #e5e7eb;
+                text-align: center; font-size: 13px; color: #6b7280;">
+        <a href="https://www.linkedin.com/in/mohdazadchaudhary5/"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Developed by © Mohd Azad Chaudhary on LinkedIn (opens in a new tab)"
+           style="color: #0f766e; font-weight: 600; text-decoration: none;">
+            Developed by © Mohd Azad Chaudhary
+        </a>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
